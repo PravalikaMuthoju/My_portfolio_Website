@@ -1,0 +1,430 @@
+<!--
+USER KEYWORD DATA
+Name: MUTHOJU PRAVALIKA
+Profession: Software Developer / SDE / AI Engineer
+Business Category: Developer
+Phone: +91 9063407481
+Email: muthojupravalika99@gmail.com
+WhatsApp: +919063407481
+Domain: muthojupravalika.dev
+Location: Hanamkonda, Telangana, India
+Resume PDF: Pravalika_Muthoju_Resume_SDE.pdf
+Colors: #0b2545 (primary) + #00bcd4 (accent)
+Font: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial
+Socials: https://github.com/PravalikaMuthoju, https://www.linkedin.com/in/pravalika-muthoju-024ab12a8
+Animation: Both (AOS + GSAP)
+-->
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Pravalika Muthoju | AI & ML | NIT Warangal Intern | Patent Published</title>
+  <meta name="description" content="B.Tech AI & ML | CGPA 9.32 | NIT Warangal Intern | Patent Published | Smart India Hackathon Top 5% | Azure AI-900 | NVIDIA Certified"/>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #0f172a;
+      --surface: rgba(255,255,255,0.07);
+      --text: #f1f5f9;
+      --text-muted: #94a3b8;
+      --accent: #00d4f1;
+      --accent-dark: #0891b2;
+      --border: rgba(0,212,241,0.18);
+      --shadow: 0 25px 50px rgba(0,0,0,0.4);
+      --radius: 22px;
+    }
+    [data-theme="light"] {
+      --bg: #f8fafc;
+      --surface: rgba(255,255,255,0.9);
+      --text: #0f172a;
+      --text-muted: #475569;
+      --accent: #0891b2;
+      --border: rgba(8,145,178,0.2);
+      --shadow: 0 25px 50px rgba(0,0,0,0.08);
+    }
+    * { margin:0; padding:0; box-sizing:border-box; }
+    body {
+      font-family: 'Inter', sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+      transition: all 0.4s ease;
+    }
+    .container { max-width: 1300px; margin: 0 auto; padding: 0 2rem; }
+    header {
+      position: fixed; top: 0; width: 100%; z-index: 1000;
+      backdrop-filter: blur(20px); background: rgba(15,23,42,0.95);
+      border-bottom: 1px solid var(--border);
+    }
+    [data-theme="light"] header { background: rgba(248,250,252,0.95); }
+    .nav {
+      display: flex; justify-content: space-between; align-items: center;
+      padding: 1.6rem 0;
+    }
+    .logo {
+      font-size: 2.4rem; font-weight: 900; color: var(--accent);
+      letter-spacing: -1.5px;
+    }
+    .nav-links {
+      display: flex; gap: 1.5rem; flex-wrap: wrap; justify-content: center;
+    }
+    .nav-links a {
+      color: var(--text-muted); text-decoration: none;
+      font-weight: 500; font-size: 1.05rem; position: relative;
+      white-space: nowrap;
+    }
+    .nav-links a::after {
+      content: ''; position: absolute; bottom: -10px; left: 0; width: 0;
+      height: 2px; background: var(--accent); transition: width 0.4s;
+    }
+    .nav-links a:hover { color: var(--accent); }
+    .nav-links a:hover::after { width: 100%; }
+
+    @media (max-width: 768px) {
+      .nav { flex-direction: column; gap: 1rem; }
+      .nav-links { order: 3; width: 100%; text-align: center; }
+    }
+
+    .hero {
+      min-height: 100vh; display: grid; grid-template-columns: 1fr 1fr;
+      align-items: center; gap: 3rem; padding: 11rem 0 8rem;
+    }
+    @media (max-width: 1024px) {
+      .hero { grid-template-columns: 1fr; text-align: center; padding-top: 8rem; gap: 4rem; }
+      .hero-right { order: -1; }
+    }
+    .hero h1 {
+      font-size: clamp(3.5rem, 8vw, 7rem); font-weight: 900; line-height: 0.95;
+    }
+    .hero .title {
+      font-size: 1.5rem; color: var(--accent); font-weight: 600; margin: 1.2rem 0;
+    }
+    .hero p { font-size: 1.2rem; color: var(--text-muted); max-width: 650px; margin: 0 auto; }
+    .btn {
+      padding: 16px 40px; border-radius: 14px; font-weight: 600; font-size: 1.1rem;
+      text-decoration: none; display: inline-block; margin: 1rem 0.6rem;
+      transition: all 0.4s;
+    }
+    .btn-primary {
+      background: var(--accent); color: white;
+      box-shadow: 0 12px 35px rgba(0,212,241,0.35);
+    }
+    .btn-primary:hover { transform: translateY(-5px); box-shadow: 0 25px 50px rgba(0,212,241,0.45); }
+    .profile-photo {
+      width: 380px; height: 380px; border-radius: 50%; object-fit: cover;
+      border: 10px solid var(--accent); box-shadow: var(--shadow);
+      transition: all 0.6s;
+    }
+    @media (max-width: 480px) {
+      .profile-photo { width: 300px; height: 300px; }
+    }
+    .profile-photo:hover { transform: scale(1.06); }
+    section { padding: 110px 0; }
+    .section-title {
+      text-align: center; font-size: 3rem; font-weight: 800; margin-bottom: 5rem;
+      color: var(--accent);
+    }
+    .project-grid {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 2.5rem;
+    }
+    .project-card {
+      background: var(--surface); border-radius: var(--radius); overflow: hidden;
+      border: 1px solid var(--border); box-shadow: var(--shadow);
+      transition: all 0.5s;
+    }
+    .project-card:hover { transform: translateY(-18px); box-shadow: 0 35px 70px rgba(0,212,241,0.25); }
+    .project-img {
+      width: 100%; height: 260px; object-fit: cover;
+    }
+    .project-content { padding: 2rem; }
+    .project-title { font-size: 1.6rem; font-weight: 700; margin-bottom: 0.8rem; }
+    .tag {
+      background: rgba(0,212,241,0.15); color: var(--accent); padding: 8px 16px;
+      border-radius: 50px; font-size: 0.9rem; font-weight: 600; margin: 0.5rem 0.5rem 0 0;
+      display: inline-block;
+    }
+    .grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem; }
+    .card {
+      background: var(--surface); padding: 2rem; border-radius: var(--radius);
+      border: 1px solid var(--border); box-shadow: var(--shadow);
+    }
+    .achievement-item {
+      background: var(--surface); padding: 1.8rem; border-radius: var(--radius);
+      border-left: 6px solid var(--accent); transition: all 0.4s;
+    }
+    .achievement-item:hover { transform: translateX(12px); }
+
+    .floating-btn {
+      position: fixed; width: 60px; height: 60px; border-radius: 50%;
+      background: var(--accent); color: white; font-size: 1.8rem;
+      display: grid; place-items: center; cursor: pointer; z-index: 999;
+      box-shadow: 0 15px 40px rgba(0,212,241,0.5); transition: all 0.4s;
+      right: 20px; border: none;
+    }
+    .floating-btn:hover { transform: scale(1.15); }
+    #contact-btn { bottom: 100px; }
+    #theme-btn { bottom: 30px; background: var(--surface); color: var(--accent); }
+    @media (max-width: 480px) {
+      .floating-btn { width: 56px; height: 56px; font-size: 1.6rem; }
+      #contact-btn { bottom: 90px; }
+      #theme-btn { bottom: 20px; }
+    }
+    .hero-buttons {
+      display: flex; flex-wrap: wrap; gap: 1rem; justify-content: center; margin: 2.5rem 0;
+    }
+    .social-links {
+      display: flex; gap: 2rem; justify-content: center; font-size: 2.2rem; flex-wrap: wrap;
+    }
+  </style>
+</head>
+<body>
+  <header class="container">
+    <nav class="nav">
+      <div class="logo">PRAVALIKA</div>
+      <div class="nav-links">
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#leadership">Leadership</a>
+        <a href="#certifications">Certifications</a>
+        <a href="#achievements">Achievements</a>
+      </div>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero container">
+    <div data-aos="fade-up">
+      <h1>Pravalika Muthoju</h1>
+      <p class="title">AI & ML Undergraduate • NIT Warangal Intern • Patent Published</p>
+      <p style="font-size:1.35rem; color:var(--text-muted); margin:1.8rem 0; max-width:680px;">
+        Passionate B.Tech AI & ML student driven by curiosity, creativity , innovation, and a vision to leverage Artificial Intelligence and Machine Learning to solve real-world challenges.
+      </p>
+      <p style="font-size:1.2rem; color:var(--text-muted);">
+        SR University (2023–2027) • CGPA 9.32 • Warangal, Telangana
+      </p>
+
+      <div class="hero-buttons">
+        <a href="mailto:muthojupravalika99@gmail.com" class="btn btn-primary">Let's Connect</a>
+        <a href="https://drive.google.com/file/d/1nBLNXi1rkYxPIxt_hENICNF1ZVTF6BJz/view?usp=sharing" download class="btn btn-primary" style="background:#0891b2;">
+          <i class="bi bi-download"></i> Download Resume
+        </a>
+      </div>
+
+      <div class="social-links">
+        <a href="https://linkedin.com/in/pravalika-muthoju-024ab12a8" target="_blank" style="color:var(--accent);"><i class="bi bi-linkedin"></i></a>
+        <a href="https://github.com/PravalikaMuthoju" target="_blank" style="color:var(--text-muted);"><i class="bi bi-github"></i></a>
+        <a href="tel:+919063407481" style="color:#25d366;"><i class="bi bi-telephone-fill"></i></a>
+      </div>
+    </div>
+     <div class="hero-right" data-aos="fade-left">
+    <img src="C:\Users\MUTHOJU PRAVALIKA\Downloads\PRAVALIKA_P1.png" alt="Pravalika Muthoju" class="profile-photo">
+</div>
+
+
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section id="experience" class="container">
+    <h2 class="section-title">Internship Experience</h2>
+    <div class="grid-3">
+      <div class="card" data-aos="fade-up">
+        <h3>Research Intern</h3>
+        <p style="color:var(--accent); font-weight:600;">NIT Warangal</p>
+        <p style="color:var(--text-muted); font-size:0.95rem;">June 2025 – Present</p>
+        <p>Worked on AI-driven research, exploring innovative  in ML applications in real-world domains.</p>
+      </div>
+      <div class="card" data-aos="fade-up" data-aos-delay="100">
+        <h3>AI Developer Intern</h3>
+        <p style="color:var(--accent); font-weight:600;">Swecha Telangana</p>
+        <p style="color:var(--text-muted); font-size:0.95rem;">June 2025 – Present</p>
+        <p>Designed and implemented scalable AI Solutions with hands-on experience in building intelligent systems.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <!-- PROJECTS -->
+<section id="projects" class="container">
+  <h2 class="section-title">Key Projects</h2>
+  <div class="project-grid">
+
+    <!-- PROJECT 1 -->
+    <div class="project-card" data-aos="fade-up">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHe1FfuWN-4iYN1GLXNm15mmbubalP40FNjQInPiUEARhDqbUISctk4DEAsPu7qGgo9CQ&usqp=CAU" class="project-img">
+      <div class="project-content">
+        <h3 class="project-title">AI-Powered Career Guidance System</h3>
+        <p>Multilingual personalized career pathways • Patent Published & Grant Selected</p>
+
+        <div>
+          <span class="tag">Patent</span>
+          <span class="tag">LLM</span>
+          <span class="tag">NLP</span>
+        </div>
+
+        <br>
+        <a href="https://github.com/PravalikaMuthoju" target="_blank" class="btn btn-primary">
+          <i class="bi bi-github"></i> View on GitHub
+        </a>
+      </div>
+    </div>
+
+    <!-- PROJECT 2 -->
+    <div class="project-card" data-aos="fade-up" data-aos-delay="100">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS23NEEnhn2ObJW-s5fOJzPEpOqjeKBgk6iHSDy1jltOat7zdNaHE3dj2lCZ2r_T_qdvH8&usqp=CAU" class="project-img">
+      <div class="project-content">
+        <h3 class="project-title">Bulb-Fixative Device</h3>
+        <p>Smart and safe solution for efficient lightbulb installations using AI + hardware</p>
+
+        <div>
+          <span class="tag">Hardware + AI</span>
+          <span class="tag">IoT</span>
+        </div>
+
+        <br>
+        <a href="https://github.com/PravalikaMuthoju" target="_blank" class="btn btn-primary">
+          <i class="bi bi-github"></i> View on GitHub
+        </a>
+      </div>
+    </div>
+
+    <!-- PROJECT 3 (SMART GRID WITH YOUR IMAGE) -->
+    <div class="project-card" data-aos="fade-up" data-aos-delay="300">
+      <img src="C:\Users\MUTHOJU PRAVALIKA\OneDrive\Desktop\website_port\SMARTGRIDPIC.png" class="project-img">
+      <div class="project-content">
+        <h3 class="project-title">Battery-Powered Smart Grid Optimizer using Reinforcement Learning</h3>
+        <p>AI-based energy optimization system that balances load efficiently • Reduced system risk by 20% • 3rd Prize – IEEE Hyderabad</p>
+
+        <div>
+          <span class="tag">Reinforcement Learning</span>
+          <span class="tag">Safe AI</span>
+          <span class="tag">Energy Optimization</span>
+        </div>
+
+        <br>
+        <a href="https://github.com/PravalikaMuthoju" target="_blank" class="btn btn-primary">
+          <i class="bi bi-github"></i> View on GitHub
+        </a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+  <!-- SKILLS -->
+  <section id="skills" class="container">
+    <h2 class="section-title">Technical Skills</h2>
+    <div class="grid-3">
+      <div class="card" data-aos="fade-up">
+        <h3>Top Skills</h3>
+        <p>Prompt Engineering • Natural Language Processing (NLP) • Front-End Development</p>
+      </div>
+      <div class="card" data-aos="fade-up" data-aos-delay="100">
+        <h3>Languages</h3>
+        <p>Python • Java • C • SQL • Data Structures & Algorithms</p>
+      </div>
+      <div class="card" data-aos="fade-up" data-aos-delay="200">
+        <h3>Tools & Frameworks</h3>
+        <p>TensorFlow • PyTorch • Scikit-learn • Hugging Face • LangChain • Git • Docker • AWS • Flask • Streamlit</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- LEADERSHIP -->
+  <section id="leadership" class="container">
+    <h2 class="section-title">Leadership Roles</h2>
+    <div class="grid-3">
+      <div class="achievement-item" data-aos="fade-up">
+        <h3>Chair</h3>
+        <p>Sankhya Mathematics & Coding Club, SR University</p>
+      </div>
+      <div class="achievement-item" data-aos="fade-up" data-aos-delay="100">
+        <h3>PR Lead</h3>
+        <p>Google Developer Student Clubs (GDSC), SR University</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CERTIFICATIONS -->
+  <section id="certifications" class="container">
+    <h2 class="section-title">Certifications</h2>
+    <div class="grid-3">
+      <div class="card" data-aos="fade-up"><strong>Microsoft Certified: Azure AI Fundamentals (AI-900)</strong></div>
+      <div class="card" data-aos="fade-up" data-aos-delay="100"><strong>NVIDIA Deep Learning Fundamentals</strong></div>
+      <div class="card" data-aos="fade-up" data-aos-delay="200"><strong>Career Essentials in Business Analysis by Microsoft and LinkedIn</strong></div>
+      <div class="card" data-aos="fade-up" data-aos-delay="300"><strong>Introduction to Machine Learning on AWS</strong></div>
+    </div>
+  </section>
+
+  <!-- ACHIEVEMENTS -->
+  <!-- ACHIEVEMENTS -->
+<section id="achievements" class="container">
+  <h2 class="section-title">Achievements & Honors</h2>
+  <div class="grid-3">
+
+    <div class="achievement-item" data-aos="fade-up">
+      <strong>Academic Excellence Award</strong> – Topper Among All Students (CGPA 9.32)
+    </div>
+
+    <div class="achievement-item highlight" data-aos="fade-up" data-aos-delay="100">
+      <strong>IEEE Hyderabad Project Expo</strong> – Won 3rd Prize for Smart Grid Optimizer Project
+    </div>
+
+    <div class="achievement-item" data-aos="fade-up" data-aos-delay="200">
+      <strong>Patent Published</strong> – AI-Powered Career Guidance System
+    </div>
+
+    <div class="achievement-item" data-aos="fade-up" data-aos-delay="300">
+      <strong>Smart India Internal Hackathon 2025</strong> – Top 5% Team (College Level)
+    </div>
+
+    <div class="achievement-item" data-aos="fade-up" data-aos-delay="400">
+      <strong>TechStorm 2025 Hackathon</strong> – Top 5% Team (College Level)
+    </div>
+
+    <div class="achievement-item" data-aos="fade-up" data-aos-delay="500">
+      <strong>District-Level Essay Competition</strong> – 2nd Prize
+    </div>
+
+    <div class="achievement-item" data-aos="fade-up" data-aos-delay="600">
+      <strong>Naukri Campus Contest 2025</strong> – All India Rank 34,237
+    </div>
+
+    <div class="achievement-item" data-aos="fade-up" data-aos-delay="700">
+      <strong>21-Days AIML Challenge</strong> – Built with India Top teams
+    </div>
+
+  </div>
+</section>
+
+  <!-- Floating Buttons -->
+  <button class="floating-btn" id="contact-btn" onclick="window.location='mailto:muthojupravalika99@gmail.com'">
+    <i class="bi bi-envelope-fill"></i>
+  </button>
+  <button class="floating-btn" id="theme-btn" onclick="toggleTheme()">
+    <i class="bi bi-moon-stars-fill"></i>
+  </button>
+
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <script>
+    AOS.init({ duration: 1100, once: true });
+    
+    function toggleTheme() {
+      const current = document.documentElement.dataset.theme || 'dark';
+      const newTheme = current === 'light' ? 'dark' : 'light';
+      document.documentElement.dataset.theme = newTheme;
+      localStorage.setItem('theme', newTheme);
+      document.querySelector('#theme-btn i').className = newTheme === 'light' ? 'bi bi-moon-stars-fill' : 'bi bi-sunh';
+    }
+    
+    if (localStorage.getItem('theme') === 'light') {
+      document.documentElement.dataset.theme = 'light';
+      document.querySelector('#theme-btn i').className = 'bi bi-sun-fill';
+    }
+  </script>
+</body>
+</html>
